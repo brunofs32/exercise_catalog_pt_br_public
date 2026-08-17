@@ -1,0 +1,66 @@
+{
+  "id": "2285",
+  "slug": "pullover-com-maquina-2285",
+  "namePtBr": "Pullover com máquina",
+  "alternateNamesPtBr": [],
+  "nameEn": "Lever Pullover",
+  "descriptionPtBr": "Pullover com máquina é um exercício voltado principalmente para latíssimo do dorso, realizado com máquina articulada.",
+  "bodyPart": "costas",
+  "primaryMuscle": "Latíssimo do dorso",
+  "secondaryMuscles": [
+    "Tríceps braquial",
+    "Ombros"
+  ],
+  "equipment": "Máquina articulada",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Puxar vertical",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar pullover com máquina",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de puxar vertical sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/2285_lever-pullover.gif",
+    "thumbnailUrl": "/media/thumbnails/2285_lever-pullover.jpg",
+    "originalFilename": "2285_lever-pullover.gif",
+    "relativePath": "back/2285_lever-pullover.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 140670,
+    "sha256": "6bc7680487df31aaac6db569a8af095a4512ebf45d2386d136e83621a85a2a36"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "3158",
+  "slug": "remada-com-pegada-fechada-em-pe-3158",
+  "namePtBr": "Remada com pegada fechada em pé",
+  "alternateNamesPtBr": [],
+  "nameEn": "Bodyweight Standing Close Grip Row",
+  "descriptionPtBr": "Remada com pegada fechada em pé é um exercício voltado principalmente para parte superior das costas, realizado com peso corporal.",
+  "bodyPart": "costas",
+  "primaryMuscle": "Parte superior das costas",
+  "secondaryMuscles": [
+    "Bíceps braquial",
+    "Antebraços"
+  ],
+  "equipment": "Peso corporal",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Puxar horizontal",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar remada com pegada fechada em pé",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de puxar horizontal sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/3158_bodyweight-standing-close-grip-row.gif",
+    "thumbnailUrl": "/media/thumbnails/3158_bodyweight-standing-close-grip-row.jpg",
+    "originalFilename": "3158_bodyweight-standing-close-grip-row.gif",
+    "relativePath": "back/3158_bodyweight-standing-close-grip-row.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 72744,
+    "sha256": "641bbcd88adfe88fba4bcb9bdbc5f36a569ce115ec55afa102f7e3bc0f129b3d"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

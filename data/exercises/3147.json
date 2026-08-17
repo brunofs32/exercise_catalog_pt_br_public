@@ -1,0 +1,65 @@
+{
+  "id": "3147",
+  "slug": "pelvic-tilt-3147",
+  "namePtBr": "Pelvic tilt",
+  "alternateNamesPtBr": [],
+  "nameEn": "Pelvic Tilt",
+  "descriptionPtBr": "Pelvic tilt é um exercício voltado principalmente para abdominais, realizado com peso corporal.",
+  "bodyPart": "abdômen",
+  "primaryMuscle": "Abdominais",
+  "secondaryMuscles": [
+    "Região lombar"
+  ],
+  "equipment": "Peso corporal",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Estabilização",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar pelvic tilt",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de estabilização sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/3147_pelvic-tilt.gif",
+    "thumbnailUrl": "/media/thumbnails/3147_pelvic-tilt.jpg",
+    "originalFilename": "3147_pelvic-tilt.gif",
+    "relativePath": "waist/3147_pelvic-tilt.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 83086,
+    "sha256": "6ecd532c6b4d9a438ce82dd07ae563bc7dad1a53e7666a51c8d25cf932de6bfb"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

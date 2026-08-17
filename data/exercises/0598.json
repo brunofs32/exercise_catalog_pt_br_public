@@ -1,0 +1,66 @@
+{
+  "id": "0598",
+  "slug": "lever-seated-hip-adduction-com-maquina-sentado-0598",
+  "namePtBr": "Lever seated hip adduction com máquina sentado",
+  "alternateNamesPtBr": [],
+  "nameEn": "Lever Seated Hip Adduction",
+  "descriptionPtBr": "Lever seated hip adduction com máquina sentado é um exercício voltado principalmente para adutores do quadril, realizado com máquina articulada.",
+  "bodyPart": "coxas",
+  "primaryMuscle": "Adutores do quadril",
+  "secondaryMuscles": [
+    "Isquiotibiais",
+    "Glúteos"
+  ],
+  "equipment": "Máquina articulada",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Dobradiça de quadril",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar lever seated hip adduction com máquina sentado",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de dobradiça de quadril sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0598_lever-seated-hip-adduction.gif",
+    "thumbnailUrl": "/media/thumbnails/0598_lever-seated-hip-adduction.jpg",
+    "originalFilename": "0598_lever-seated-hip-adduction.gif",
+    "relativePath": "upper-legs/0598_lever-seated-hip-adduction.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 134395,
+    "sha256": "bdaba331f3282ea7ba1cb6eafcf11b97fbc4e5aa3505e7f10161fce758d3c0ef"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

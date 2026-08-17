@@ -1,0 +1,66 @@
+{
+  "id": "3560",
+  "slug": "rosca-martelo-com-halter-alternado-em-pe-3560",
+  "namePtBr": "Rosca martelo com halter alternado em pé",
+  "alternateNamesPtBr": [],
+  "nameEn": "Dumbbell Standing Alternate Hammer Curl And Press",
+  "descriptionPtBr": "Rosca martelo com halter alternado em pé é um exercício voltado principalmente para bíceps braquial, realizado com halter.",
+  "bodyPart": "braços",
+  "primaryMuscle": "Bíceps braquial",
+  "secondaryMuscles": [
+    "Antebraços",
+    "Ombros"
+  ],
+  "equipment": "Halter",
+  "difficulty": "iniciante",
+  "exerciseType": "isolado",
+  "movementPattern": "Flexão de cotovelo",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar rosca martelo com halter alternado em pé",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de flexão de cotovelo sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/3560_dumbbell-standing-alternate-hammer-curl-and-press.gif",
+    "thumbnailUrl": "/media/thumbnails/3560_dumbbell-standing-alternate-hammer-curl-and-press.jpg",
+    "originalFilename": "3560_dumbbell-standing-alternate-hammer-curl-and-press.gif",
+    "relativePath": "upper-arms/3560_dumbbell-standing-alternate-hammer-curl-and-press.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 18,
+    "fps": 4,
+    "durationMs": 4500,
+    "sizeBytes": 72042,
+    "sha256": "2e51a3d4261aa4f9b31a01daea145e9c2b36e78ec45821af3509de4b372591a5"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

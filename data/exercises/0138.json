@@ -1,0 +1,66 @@
+{
+  "id": "0138",
+  "slug": "bottoms-up-0138",
+  "namePtBr": "Bottoms up",
+  "alternateNamesPtBr": [],
+  "nameEn": "Bottoms Up",
+  "descriptionPtBr": "Bottoms up é um exercício voltado principalmente para abdominais, realizado com peso corporal.",
+  "bodyPart": "abdômen",
+  "primaryMuscle": "Abdominais",
+  "secondaryMuscles": [
+    "Oblíquos",
+    "Flexores do quadril"
+  ],
+  "equipment": "Peso corporal",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Estabilização",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar bottoms up",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de estabilização sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0138_bottoms-up.gif",
+    "thumbnailUrl": "/media/thumbnails/0138_bottoms-up.jpg",
+    "originalFilename": "0138_bottoms-up.gif",
+    "relativePath": "waist/0138_bottoms-up.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 65786,
+    "sha256": "e5e6a60bc8055f9a49b817c68e15ba5ac1a27138e632e2dc7d9ff44778639ee8"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

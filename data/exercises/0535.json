@@ -1,0 +1,67 @@
+{
+  "id": "0535",
+  "slug": "kettlebell-hang-clean-0535",
+  "namePtBr": "Kettlebell hang clean",
+  "alternateNamesPtBr": [],
+  "nameEn": "Kettlebell Hang Clean",
+  "descriptionPtBr": "Kettlebell hang clean é um exercício voltado principalmente para isquiotibiais, realizado com kettlebell.",
+  "bodyPart": "coxas",
+  "primaryMuscle": "Isquiotibiais",
+  "secondaryMuscles": [
+    "Glúteos",
+    "Quadríceps",
+    "Panturrilhas"
+  ],
+  "equipment": "Kettlebell",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Agachamento",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar kettlebell hang clean",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de agachamento sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0535_kettlebell-hang-clean.gif",
+    "thumbnailUrl": "/media/thumbnails/0535_kettlebell-hang-clean.jpg",
+    "originalFilename": "0535_kettlebell-hang-clean.gif",
+    "relativePath": "upper-legs/0535_kettlebell-hang-clean.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 18,
+    "fps": 4,
+    "durationMs": 4500,
+    "sizeBytes": 100118,
+    "sha256": "9c1cc6ebe8edd8bba7893b72b9c44371ffc4f46be333a213a2b1e1a473fb480e"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

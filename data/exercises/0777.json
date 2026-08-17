@@ -1,0 +1,66 @@
+{
+  "id": "0777",
+  "slug": "spell-caster-0777",
+  "namePtBr": "Spell caster",
+  "alternateNamesPtBr": [],
+  "nameEn": "Spell Caster",
+  "descriptionPtBr": "Spell caster é um exercício voltado principalmente para abdominais, realizado com halter.",
+  "bodyPart": "abdômen",
+  "primaryMuscle": "Abdominais",
+  "secondaryMuscles": [
+    "Oblíquos",
+    "Região lombar"
+  ],
+  "equipment": "Halter",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Estabilização",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar spell caster",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de estabilização sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0777_spell-caster.gif",
+    "thumbnailUrl": "/media/thumbnails/0777_spell-caster.jpg",
+    "originalFilename": "0777_spell-caster.gif",
+    "relativePath": "waist/0777_spell-caster.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 83869,
+    "sha256": "e5f03b40976ff4398b70b5093becee3165579681927c6621a40e3782deceaffb"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

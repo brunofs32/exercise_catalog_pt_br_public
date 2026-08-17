@@ -1,0 +1,65 @@
+{
+  "id": "1723",
+  "slug": "triceps-na-polia-unilateral-1723",
+  "namePtBr": "Tríceps na polia unilateral",
+  "alternateNamesPtBr": [],
+  "nameEn": "Cable One Arm Tricep Pushdown",
+  "descriptionPtBr": "Tríceps na polia unilateral é um exercício voltado principalmente para tríceps braquial, realizado com polia.",
+  "bodyPart": "braços",
+  "primaryMuscle": "Tríceps braquial",
+  "secondaryMuscles": [
+    "Antebraços"
+  ],
+  "equipment": "Polia",
+  "difficulty": "intermediário",
+  "exerciseType": "composto",
+  "movementPattern": "Extensão de cotovelo",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar tríceps na polia unilateral",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de extensão de cotovelo sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/1723_cable-one-arm-tricep-pushdown.gif",
+    "thumbnailUrl": "/media/thumbnails/1723_cable-one-arm-tricep-pushdown.jpg",
+    "originalFilename": "1723_cable-one-arm-tricep-pushdown.gif",
+    "relativePath": "upper-arms/1723_cable-one-arm-tricep-pushdown.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 109590,
+    "sha256": "95e0d68ad9214b80c48f4241f15102f2765927e67301b5f0832afd2d5b236252"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

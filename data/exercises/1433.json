@@ -1,0 +1,68 @@
+{
+  "id": "1433",
+  "slug": "agachamento-com-maquina-smith-frontal-1433",
+  "namePtBr": "Agachamento com máquina Smith frontal",
+  "alternateNamesPtBr": [],
+  "nameEn": "Smith Front Squat (Clean Grip)",
+  "descriptionPtBr": "Agachamento com máquina Smith frontal é um exercício voltado principalmente para glúteos, realizado com máquina smith.",
+  "bodyPart": "coxas",
+  "primaryMuscle": "Glúteos",
+  "secondaryMuscles": [
+    "Quadríceps",
+    "Isquiotibiais",
+    "Panturrilhas",
+    "Core"
+  ],
+  "equipment": "Máquina Smith",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Agachamento",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar agachamento com máquina smith frontal",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de agachamento sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/1433_smith-front-squat-clean-grip.gif",
+    "thumbnailUrl": "/media/thumbnails/1433_smith-front-squat-clean-grip.jpg",
+    "originalFilename": "1433_smith-front-squat-clean-grip.gif",
+    "relativePath": "upper-legs/1433_smith-front-squat-clean-grip.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 106121,
+    "sha256": "1e657aa2deb188d48005ab3842b3c35c99983a96c9ac7d1785c7406a555d3652"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

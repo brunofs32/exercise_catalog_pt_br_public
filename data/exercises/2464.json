@@ -1,0 +1,67 @@
+{
+  "id": "2464",
+  "slug": "remada-com-polia-2464",
+  "namePtBr": "Remada com polia",
+  "alternateNamesPtBr": [],
+  "nameEn": "Cable Thibaudeau Kayak Row",
+  "descriptionPtBr": "Remada com polia é um exercício voltado principalmente para latíssimo do dorso, realizado com polia.",
+  "bodyPart": "costas",
+  "primaryMuscle": "Latíssimo do dorso",
+  "secondaryMuscles": [
+    "Bíceps braquial",
+    "Romboides",
+    "Deltoide posterior"
+  ],
+  "equipment": "Polia",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Puxar horizontal",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar remada com polia",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de puxar horizontal sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/2464_cable-thibaudeau-kayak-row.gif",
+    "thumbnailUrl": "/media/thumbnails/2464_cable-thibaudeau-kayak-row.jpg",
+    "originalFilename": "2464_cable-thibaudeau-kayak-row.gif",
+    "relativePath": "back/2464_cable-thibaudeau-kayak-row.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 24,
+    "fps": 4.8,
+    "durationMs": 5000,
+    "sizeBytes": 165664,
+    "sha256": "8991d53e823c04653c890ea85336c5aef3b6930c1183d9d3bd971d8078e9ea38"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "1430",
+  "slug": "barra-fixa-1430",
+  "namePtBr": "Barra fixa",
+  "alternateNamesPtBr": [],
+  "nameEn": "Chest Dip (On Dip-Pull-Up Cage)",
+  "descriptionPtBr": "Barra fixa é um exercício voltado principalmente para peitoral maior, realizado com peso corporal.",
+  "bodyPart": "peito",
+  "primaryMuscle": "Peitoral maior",
+  "secondaryMuscles": [
+    "Tríceps braquial",
+    "Ombros"
+  ],
+  "equipment": "Peso corporal",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Empurrar horizontal",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar barra fixa",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de empurrar horizontal sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/1430_chest-dip-on-dip-pull-up-cage.gif",
+    "thumbnailUrl": "/media/thumbnails/1430_chest-dip-on-dip-pull-up-cage.jpg",
+    "originalFilename": "1430_chest-dip-on-dip-pull-up-cage.gif",
+    "relativePath": "chest/1430_chest-dip-on-dip-pull-up-cage.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 91901,
+    "sha256": "356c64c85b5c4fac97554d2ca0276646eeffd4ad82a5a11a4a1c17c213b905b6"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

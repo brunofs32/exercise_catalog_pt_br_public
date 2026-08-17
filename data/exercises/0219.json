@@ -1,0 +1,66 @@
+{
+  "id": "0219",
+  "slug": "desenvolvimento-de-ombros-com-polia-0219",
+  "namePtBr": "Desenvolvimento de ombros com polia",
+  "alternateNamesPtBr": [],
+  "nameEn": "Cable Shoulder Press",
+  "descriptionPtBr": "Desenvolvimento de ombros com polia é um exercício voltado principalmente para deltoides, realizado com polia.",
+  "bodyPart": "ombros",
+  "primaryMuscle": "Deltoides",
+  "secondaryMuscles": [
+    "Tríceps braquial",
+    "Parte superior das costas"
+  ],
+  "equipment": "Polia",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Empurrar vertical",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar desenvolvimento de ombros com polia",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de empurrar vertical sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0219_cable-shoulder-press.gif",
+    "thumbnailUrl": "/media/thumbnails/0219_cable-shoulder-press.jpg",
+    "originalFilename": "0219_cable-shoulder-press.gif",
+    "relativePath": "shoulders/0219_cable-shoulder-press.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 65774,
+    "sha256": "54a8336bf3fdc2e51ab25def8e9afa01c4282a1c33d722c2e1e41f4042576095"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "1398",
+  "slug": "standing-calves-calf-stretch-em-pe-1398",
+  "namePtBr": "Standing calves calf stretch em pé",
+  "alternateNamesPtBr": [],
+  "nameEn": "Standing Calves Calf Stretch",
+  "descriptionPtBr": "Standing calves calf stretch em pé é um exercício voltado principalmente para panturrilhas, realizado com peso corporal.",
+  "bodyPart": "panturrilhas",
+  "primaryMuscle": "Panturrilhas",
+  "secondaryMuscles": [
+    "Isquiotibiais",
+    "Glúteos"
+  ],
+  "equipment": "Peso corporal",
+  "difficulty": "iniciante",
+  "exerciseType": "isolado",
+  "movementPattern": "Flexão plantar",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar standing calves calf stretch em pé",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de flexão plantar sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/1398_standing-calves-calf-stretch.gif",
+    "thumbnailUrl": "/media/thumbnails/1398_standing-calves-calf-stretch.jpg",
+    "originalFilename": "1398_standing-calves-calf-stretch.gif",
+    "relativePath": "lower-legs/1398_standing-calves-calf-stretch.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 129689,
+    "sha256": "e06bfca8f1efc72094d820b9c4565cb54d4c61312bae0d94365dcbba5f873273"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "0065",
+  "slug": "barbell-one-arm-floor-press-com-barra-unilateral-0065",
+  "namePtBr": "Barbell one arm floor press com barra unilateral",
+  "alternateNamesPtBr": [],
+  "nameEn": "Barbell One Arm Floor Press",
+  "descriptionPtBr": "Barbell one arm floor press com barra unilateral é um exercício voltado principalmente para tríceps braquial, realizado com barra.",
+  "bodyPart": "braços",
+  "primaryMuscle": "Tríceps braquial",
+  "secondaryMuscles": [
+    "Peitoral",
+    "Ombros"
+  ],
+  "equipment": "Barra",
+  "difficulty": "intermediário",
+  "exerciseType": "composto",
+  "movementPattern": "Flexão de cotovelo",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar barbell one arm floor press com barra unilateral",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de flexão de cotovelo sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0065_barbell-one-arm-floor-press.gif",
+    "thumbnailUrl": "/media/thumbnails/0065_barbell-one-arm-floor-press.jpg",
+    "originalFilename": "0065_barbell-one-arm-floor-press.gif",
+    "relativePath": "upper-arms/0065_barbell-one-arm-floor-press.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 72345,
+    "sha256": "edc4aff6bcba635afb5ead2a86bac3b3b20e7d2f1f6bdeb2e7d899b25efc7388"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

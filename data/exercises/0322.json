@@ -1,0 +1,65 @@
+{
+  "id": "0322",
+  "slug": "rosca-de-biceps-com-halter-inclinado-0322",
+  "namePtBr": "Rosca de bíceps com halter inclinado",
+  "alternateNamesPtBr": [],
+  "nameEn": "Dumbbell Incline Inner Biceps Curl",
+  "descriptionPtBr": "Rosca de bíceps com halter inclinado é um exercício voltado principalmente para bíceps braquial, realizado com halter.",
+  "bodyPart": "braços",
+  "primaryMuscle": "Bíceps braquial",
+  "secondaryMuscles": [
+    "Antebraços"
+  ],
+  "equipment": "Halter",
+  "difficulty": "intermediário",
+  "exerciseType": "isolado",
+  "movementPattern": "Flexão de cotovelo",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar rosca de bíceps com halter inclinado",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de flexão de cotovelo sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0322_dumbbell-incline-inner-biceps-curl.gif",
+    "thumbnailUrl": "/media/thumbnails/0322_dumbbell-incline-inner-biceps-curl.jpg",
+    "originalFilename": "0322_dumbbell-incline-inner-biceps-curl.gif",
+    "relativePath": "upper-arms/0322_dumbbell-incline-inner-biceps-curl.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 125352,
+    "sha256": "1330e9582495b06a1ca9a3f1b805aa056e644684066965b332d9e132d61620bb"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

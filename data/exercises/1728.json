@@ -1,0 +1,65 @@
+{
+  "id": "1728",
+  "slug": "coice-de-triceps-com-polia-1728",
+  "namePtBr": "Coice de tríceps com polia",
+  "alternateNamesPtBr": [],
+  "nameEn": "Cable Two Arm Tricep Kickback",
+  "descriptionPtBr": "Coice de tríceps com polia é um exercício voltado principalmente para tríceps braquial, realizado com polia.",
+  "bodyPart": "braços",
+  "primaryMuscle": "Tríceps braquial",
+  "secondaryMuscles": [
+    "Ombros"
+  ],
+  "equipment": "Polia",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Extensão de cotovelo",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar coice de tríceps com polia",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de extensão de cotovelo sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/1728_cable-two-arm-tricep-kickback.gif",
+    "thumbnailUrl": "/media/thumbnails/1728_cable-two-arm-tricep-kickback.jpg",
+    "originalFilename": "1728_cable-two-arm-tricep-kickback.gif",
+    "relativePath": "upper-arms/1728_cable-two-arm-tricep-kickback.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 144980,
+    "sha256": "41a3e9aae36bf0e3d258cf1f8e95de55806e46655e3ce2a6c7a31e787ebee3e0"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

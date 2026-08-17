@@ -1,0 +1,66 @@
+{
+  "id": "1490",
+  "slug": "elevacao-de-panturrilhas-em-pe-1490",
+  "namePtBr": "Elevação de panturrilhas em pé",
+  "alternateNamesPtBr": [],
+  "nameEn": "Standing Calf Raise (On A Staircase)",
+  "descriptionPtBr": "Elevação de panturrilhas em pé é um exercício voltado principalmente para panturrilhas, realizado com peso corporal.",
+  "bodyPart": "panturrilhas",
+  "primaryMuscle": "Panturrilhas",
+  "secondaryMuscles": [
+    "Tornozelos",
+    "Pés"
+  ],
+  "equipment": "Peso corporal",
+  "difficulty": "iniciante",
+  "exerciseType": "isolado",
+  "movementPattern": "Flexão plantar",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar elevação de panturrilhas em pé",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de flexão plantar sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/1490_standing-calf-raise-on-a-staircase.gif",
+    "thumbnailUrl": "/media/thumbnails/1490_standing-calf-raise-on-a-staircase.jpg",
+    "originalFilename": "1490_standing-calf-raise-on-a-staircase.gif",
+    "relativePath": "lower-legs/1490_standing-calf-raise-on-a-staircase.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 71930,
+    "sha256": "7b16ed9a6650ffd36808f3ce69e44c9d575b1225388c46120e25174d8cf1f9f7"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

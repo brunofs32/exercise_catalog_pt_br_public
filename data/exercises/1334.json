@@ -1,0 +1,66 @@
+{
+  "id": "1334",
+  "slug": "extensao-lombar-1334",
+  "namePtBr": "Extensão lombar",
+  "alternateNamesPtBr": [],
+  "nameEn": "Exercise Ball Back Extension With Hands Behind Head",
+  "descriptionPtBr": "Extensão lombar é um exercício voltado principalmente para eretores da espinha, realizado com bola suíça.",
+  "bodyPart": "costas",
+  "primaryMuscle": "Eretores da espinha",
+  "secondaryMuscles": [
+    "Glúteos",
+    "Isquiotibiais"
+  ],
+  "equipment": "Bola suíça",
+  "difficulty": "iniciante",
+  "exerciseType": "isolado",
+  "movementPattern": "Puxar horizontal",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar extensão lombar",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de puxar horizontal sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/1334_exercise-ball-back-extension-with-hands-behind-head.gif",
+    "thumbnailUrl": "/media/thumbnails/1334_exercise-ball-back-extension-with-hands-behind-head.jpg",
+    "originalFilename": "1334_exercise-ball-back-extension-with-hands-behind-head.gif",
+    "relativePath": "back/1334_exercise-ball-back-extension-with-hands-behind-head.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 83496,
+    "sha256": "637dfa6a44a4289f580146a8d07bb6e949194f97f75de0d59a3a8b9359559aca"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

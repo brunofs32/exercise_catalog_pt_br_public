@@ -1,0 +1,67 @@
+{
+  "id": "0664",
+  "slug": "flexao-de-bracos-lateral-0664",
+  "namePtBr": "Flexão de braços lateral",
+  "alternateNamesPtBr": [],
+  "nameEn": "Push Up To Side Plank",
+  "descriptionPtBr": "Flexão de braços lateral é um exercício voltado principalmente para abdominais, realizado com peso corporal.",
+  "bodyPart": "abdômen",
+  "primaryMuscle": "Abdominais",
+  "secondaryMuscles": [
+    "Ombros",
+    "Peitoral",
+    "Tríceps braquial"
+  ],
+  "equipment": "Peso corporal",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Rotação",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar flexão de braços lateral",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de rotação sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0664_push-up-to-side-plank.gif",
+    "thumbnailUrl": "/media/thumbnails/0664_push-up-to-side-plank.jpg",
+    "originalFilename": "0664_push-up-to-side-plank.gif",
+    "relativePath": "waist/0664_push-up-to-side-plank.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 18,
+    "fps": 4,
+    "durationMs": 4500,
+    "sizeBytes": 106734,
+    "sha256": "4fdf1233ac8b05e0da0cf0e5e70c117da54c2ee7e3bc03340b07447af4e420c0"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

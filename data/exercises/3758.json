@@ -1,0 +1,66 @@
+{
+  "id": "3758",
+  "slug": "supino-na-maquina-em-pe-3758",
+  "namePtBr": "Supino na máquina em pé",
+  "alternateNamesPtBr": [],
+  "nameEn": "Lever Standing Chest Press",
+  "descriptionPtBr": "Supino na máquina em pé é um exercício voltado principalmente para peitoral maior, realizado com máquina articulada.",
+  "bodyPart": "peito",
+  "primaryMuscle": "Peitoral maior",
+  "secondaryMuscles": [
+    "Ombros",
+    "Tríceps braquial"
+  ],
+  "equipment": "Máquina articulada",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Empurrar horizontal",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar supino na máquina em pé",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de empurrar horizontal sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/3758_lever-standing-chest-press.gif",
+    "thumbnailUrl": "/media/thumbnails/3758_lever-standing-chest-press.jpg",
+    "originalFilename": "3758_lever-standing-chest-press.gif",
+    "relativePath": "chest/3758_lever-standing-chest-press.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 138205,
+    "sha256": "ab3d3e1e6822dbabd18b0a399f55cd25953542f8815f71d4e5e89f6abf7ea889"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

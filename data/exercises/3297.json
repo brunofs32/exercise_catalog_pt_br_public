@@ -1,0 +1,67 @@
+{
+  "id": "3297",
+  "slug": "back-lever-com-maquina-3297",
+  "namePtBr": "Back lever com máquina",
+  "alternateNamesPtBr": [],
+  "nameEn": "Back Lever",
+  "descriptionPtBr": "Back lever com máquina é um exercício voltado principalmente para parte superior das costas, realizado com peso corporal.",
+  "bodyPart": "costas",
+  "primaryMuscle": "Parte superior das costas",
+  "secondaryMuscles": [
+    "Bíceps braquial",
+    "Antebraços",
+    "Core"
+  ],
+  "equipment": "Peso corporal",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Puxar horizontal",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar back lever com máquina",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de puxar horizontal sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/3297_back-lever.gif",
+    "thumbnailUrl": "/media/thumbnails/3297_back-lever.jpg",
+    "originalFilename": "3297_back-lever.gif",
+    "relativePath": "back/3297_back-lever.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 5.714,
+    "durationMs": 2100,
+    "sizeBytes": 84531,
+    "sha256": "360d0932cd37664af6376a760bb857c748f1ed4afd78c89e44654bdda10ee9e2"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

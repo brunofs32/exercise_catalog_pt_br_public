@@ -1,0 +1,68 @@
+{
+  "id": "2311",
+  "slug": "caminhada-2311",
+  "namePtBr": "Caminhada",
+  "alternateNamesPtBr": [],
+  "nameEn": "Walking On Stepmill",
+  "descriptionPtBr": "Caminhada é um exercício voltado principalmente para sistema cardiovascular, realizado com simulador de escada.",
+  "bodyPart": "cardio",
+  "primaryMuscle": "Sistema cardiovascular",
+  "secondaryMuscles": [
+    "Quadríceps",
+    "Isquiotibiais",
+    "Glúteos",
+    "Panturrilhas"
+  ],
+  "equipment": "Simulador de escada",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Locomoção",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar caminhada",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de locomoção sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/2311_walking-on-stepmill.gif",
+    "thumbnailUrl": "/media/thumbnails/2311_walking-on-stepmill.jpg",
+    "originalFilename": "2311_walking-on-stepmill.gif",
+    "relativePath": "cardio/2311_walking-on-stepmill.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 91245,
+    "sha256": "ba7b42c2d10f4cc452d81219ee2911d1daed6b8240b4b91442be1827720cdbbc"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

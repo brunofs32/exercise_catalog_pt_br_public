@@ -1,0 +1,65 @@
+{
+  "id": "1495",
+  "slug": "abdominal-curto-1495",
+  "namePtBr": "Abdominal curto",
+  "alternateNamesPtBr": [],
+  "nameEn": "Oblique Crunch V. 2",
+  "descriptionPtBr": "Abdominal curto é um exercício voltado principalmente para abdominais, realizado com peso corporal.",
+  "bodyPart": "abdômen",
+  "primaryMuscle": "Abdominais",
+  "secondaryMuscles": [
+    "Oblíquos"
+  ],
+  "equipment": "Peso corporal",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Rotação",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar abdominal curto",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de rotação sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/1495_oblique-crunch-v-2.gif",
+    "thumbnailUrl": "/media/thumbnails/1495_oblique-crunch-v-2.jpg",
+    "originalFilename": "1495_oblique-crunch-v-2.gif",
+    "relativePath": "waist/1495_oblique-crunch-v-2.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 94002,
+    "sha256": "30b1f4cbc2daf5ce1b86a8cc96de0e53d5f207ca26ffefaf56ad504803f6db6c"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

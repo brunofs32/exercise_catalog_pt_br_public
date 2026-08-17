@@ -1,0 +1,66 @@
+{
+  "id": "2470",
+  "slug": "dumbbell-lying-on-floor-rear-delt-raise-com-halter-deitado-2470",
+  "namePtBr": "Dumbbell lying on floor rear delt raise com halter deitado",
+  "alternateNamesPtBr": [],
+  "nameEn": "Dumbbell Lying On Floor Rear Delt Raise",
+  "descriptionPtBr": "Dumbbell lying on floor rear delt raise com halter deitado é um exercício voltado principalmente para deltoides, realizado com halter.",
+  "bodyPart": "ombros",
+  "primaryMuscle": "Deltoides",
+  "secondaryMuscles": [
+    "Trapézio",
+    "Romboides"
+  ],
+  "equipment": "Halter",
+  "difficulty": "iniciante",
+  "exerciseType": "isolado",
+  "movementPattern": "Elevação de ombro",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar dumbbell lying on floor rear delt raise com halter deitado",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de elevação de ombro sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/2470_dumbbell-lying-on-floor-rear-delt-raise.gif",
+    "thumbnailUrl": "/media/thumbnails/2470_dumbbell-lying-on-floor-rear-delt-raise.jpg",
+    "originalFilename": "2470_dumbbell-lying-on-floor-rear-delt-raise.gif",
+    "relativePath": "shoulders/2470_dumbbell-lying-on-floor-rear-delt-raise.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 106350,
+    "sha256": "5d0b851e74e3618a74b0ff5970e810d51b64e8bf0330fa1690a1a1a94dc1f335"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

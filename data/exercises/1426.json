@@ -1,0 +1,66 @@
+{
+  "id": "1426",
+  "slug": "flexao-de-punhos-com-maquina-smith-sentado-1426",
+  "namePtBr": "Flexão de punhos com máquina Smith sentado",
+  "alternateNamesPtBr": [],
+  "nameEn": "Smith Seated Wrist Curl",
+  "descriptionPtBr": "Flexão de punhos com máquina Smith sentado é um exercício voltado principalmente para antebraços, realizado com máquina smith.",
+  "bodyPart": "antebraços",
+  "primaryMuscle": "Antebraços",
+  "secondaryMuscles": [
+    "Bíceps braquial",
+    "Braquial"
+  ],
+  "equipment": "Máquina Smith",
+  "difficulty": "iniciante",
+  "exerciseType": "isolado",
+  "movementPattern": "Flexão ou extensão do punho",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar flexão de punhos com máquina smith sentado",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de flexão ou extensão do punho sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/1426_smith-seated-wrist-curl.gif",
+    "thumbnailUrl": "/media/thumbnails/1426_smith-seated-wrist-curl.jpg",
+    "originalFilename": "1426_smith-seated-wrist-curl.gif",
+    "relativePath": "lower-arms/1426_smith-seated-wrist-curl.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 110923,
+    "sha256": "058196db285d3736afd9a2b710faf8095ed314cfcc62f8dd33d797eb78b81b08"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

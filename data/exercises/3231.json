@@ -1,0 +1,66 @@
+{
+  "id": "3231",
+  "slug": "two-toe-touch-male-3231",
+  "namePtBr": "Two toe touch male",
+  "alternateNamesPtBr": [],
+  "nameEn": "Two Toe Touch (Male)",
+  "descriptionPtBr": "Two toe touch male é um exercício voltado principalmente para eretores da espinha, realizado com peso corporal.",
+  "bodyPart": "costas",
+  "primaryMuscle": "Eretores da espinha",
+  "secondaryMuscles": [
+    "Isquiotibiais",
+    "Glúteos"
+  ],
+  "equipment": "Peso corporal",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Puxar horizontal",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar two toe touch male",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de puxar horizontal sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/3231_two-toe-touch-male.gif",
+    "thumbnailUrl": "/media/thumbnails/3231_two-toe-touch-male.jpg",
+    "originalFilename": "3231_two-toe-touch-male.gif",
+    "relativePath": "back/3231_two-toe-touch-male.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 30,
+    "fps": 5.455,
+    "durationMs": 5500,
+    "sizeBytes": 130687,
+    "sha256": "b159162c49c31b33004bab17e90bc44b9248054a580668d962954704e97927c1"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

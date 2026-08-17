@@ -1,0 +1,67 @@
+{
+  "id": "0750",
+  "slug": "agachamento-com-maquina-smith-0750",
+  "namePtBr": "Agachamento com máquina Smith",
+  "alternateNamesPtBr": [],
+  "nameEn": "Smith Chair Squat",
+  "descriptionPtBr": "Agachamento com máquina Smith é um exercício voltado principalmente para quadríceps, realizado com máquina smith.",
+  "bodyPart": "coxas",
+  "primaryMuscle": "Quadríceps",
+  "secondaryMuscles": [
+    "Glúteos",
+    "Isquiotibiais",
+    "Panturrilhas"
+  ],
+  "equipment": "Máquina Smith",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Agachamento",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar agachamento com máquina smith",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de agachamento sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0750_smith-chair-squat.gif",
+    "thumbnailUrl": "/media/thumbnails/0750_smith-chair-squat.jpg",
+    "originalFilename": "0750_smith-chair-squat.gif",
+    "relativePath": "upper-legs/0750_smith-chair-squat.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 107478,
+    "sha256": "524dbd970d8bbe996fa6137b0dff27b2908196e73af38d8c5b48c968f341a13d"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

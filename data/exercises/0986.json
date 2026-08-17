@@ -1,0 +1,66 @@
+{
+  "id": "0986",
+  "slug": "rosca-de-biceps-com-faixa-elastica-acima-da-cabeca-unilateral-0986",
+  "namePtBr": "Rosca de bíceps com faixa elástica acima da cabeça unilateral",
+  "alternateNamesPtBr": [],
+  "nameEn": "Band One Arm Overhead Biceps Curl",
+  "descriptionPtBr": "Rosca de bíceps com faixa elástica acima da cabeça unilateral é um exercício voltado principalmente para bíceps braquial, realizado com faixa elástica.",
+  "bodyPart": "braços",
+  "primaryMuscle": "Bíceps braquial",
+  "secondaryMuscles": [
+    "Antebraços",
+    "Ombros"
+  ],
+  "equipment": "Faixa elástica",
+  "difficulty": "intermediário",
+  "exerciseType": "isolado",
+  "movementPattern": "Flexão de cotovelo",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar rosca de bíceps com faixa elástica acima da cabeça unilateral",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de flexão de cotovelo sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0986_band-one-arm-overhead-biceps-curl.gif",
+    "thumbnailUrl": "/media/thumbnails/0986_band-one-arm-overhead-biceps-curl.jpg",
+    "originalFilename": "0986_band-one-arm-overhead-biceps-curl.gif",
+    "relativePath": "upper-arms/0986_band-one-arm-overhead-biceps-curl.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 89447,
+    "sha256": "51f2be5ad1db7ac162970b1d606bae030ddea6445227a0c3648a8c91f0f73dc2"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

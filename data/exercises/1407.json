@@ -1,0 +1,65 @@
+{
+  "id": "1407",
+  "slug": "calf-push-stretch-with-hands-against-wall-1407",
+  "namePtBr": "Calf push stretch with hands against wall",
+  "alternateNamesPtBr": [],
+  "nameEn": "Calf Push Stretch With Hands Against Wall",
+  "descriptionPtBr": "Calf push stretch with hands against wall é um exercício voltado principalmente para panturrilhas, realizado com peso corporal.",
+  "bodyPart": "panturrilhas",
+  "primaryMuscle": "Panturrilhas",
+  "secondaryMuscles": [
+    "Isquiotibiais"
+  ],
+  "equipment": "Peso corporal",
+  "difficulty": "iniciante",
+  "exerciseType": "isolado",
+  "movementPattern": "Flexão plantar",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar calf push stretch with hands against wall",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de flexão plantar sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/1407_calf-push-stretch-with-hands-against-wall.gif",
+    "thumbnailUrl": "/media/thumbnails/1407_calf-push-stretch-with-hands-against-wall.jpg",
+    "originalFilename": "1407_calf-push-stretch-with-hands-against-wall.gif",
+    "relativePath": "lower-legs/1407_calf-push-stretch-with-hands-against-wall.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 55874,
+    "sha256": "3e7d8dc3514506d8f55cef9ee2f4ba195666f908bbdac833c1e47690e70da66b"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

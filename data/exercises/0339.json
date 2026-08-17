@@ -1,0 +1,65 @@
+{
+  "id": "0339",
+  "slug": "dumbbell-lying-femoral-com-halter-deitado-0339",
+  "namePtBr": "Dumbbell lying femoral com halter deitado",
+  "alternateNamesPtBr": [],
+  "nameEn": "Dumbbell Lying Femoral",
+  "descriptionPtBr": "Dumbbell lying femoral com halter deitado é um exercício voltado principalmente para isquiotibiais, realizado com halter.",
+  "bodyPart": "coxas",
+  "primaryMuscle": "Isquiotibiais",
+  "secondaryMuscles": [
+    "Glúteos"
+  ],
+  "equipment": "Halter",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Agachamento",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar dumbbell lying femoral com halter deitado",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de agachamento sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0339_dumbbell-lying-femoral.gif",
+    "thumbnailUrl": "/media/thumbnails/0339_dumbbell-lying-femoral.jpg",
+    "originalFilename": "0339_dumbbell-lying-femoral.gif",
+    "relativePath": "upper-legs/0339_dumbbell-lying-femoral.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 76970,
+    "sha256": "a6dba01431b87fe1ebe2f12875f82d0859566d2623a5da7e5453be5e459675e8"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

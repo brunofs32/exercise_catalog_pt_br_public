@@ -1,0 +1,66 @@
+{
+  "id": "0408",
+  "slug": "dumbbell-side-lying-one-hand-raise-com-halter-deitado-lateral-0408",
+  "namePtBr": "Dumbbell side lying one hand raise com halter deitado lateral",
+  "alternateNamesPtBr": [],
+  "nameEn": "Dumbbell Side Lying One Hand Raise",
+  "descriptionPtBr": "Dumbbell side lying one hand raise com halter deitado lateral é um exercício voltado principalmente para deltoides, realizado com halter.",
+  "bodyPart": "ombros",
+  "primaryMuscle": "Deltoides",
+  "secondaryMuscles": [
+    "Trapézio",
+    "Romboides"
+  ],
+  "equipment": "Halter",
+  "difficulty": "iniciante",
+  "exerciseType": "isolado",
+  "movementPattern": "Elevação de ombro",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar dumbbell side lying one hand raise com halter deitado lateral",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de elevação de ombro sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0408_dumbbell-side-lying-one-hand-raise.gif",
+    "thumbnailUrl": "/media/thumbnails/0408_dumbbell-side-lying-one-hand-raise.jpg",
+    "originalFilename": "0408_dumbbell-side-lying-one-hand-raise.gif",
+    "relativePath": "shoulders/0408_dumbbell-side-lying-one-hand-raise.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 89439,
+    "sha256": "d8ab5acacc0f58af7ca22230283ca9305586a34a183fc66b5a87178a89fc885f"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

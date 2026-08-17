@@ -1,0 +1,66 @@
+{
+  "id": "3239",
+  "slug": "prancha-ajoelhado-3239",
+  "namePtBr": "Prancha ajoelhado",
+  "alternateNamesPtBr": [],
+  "nameEn": "Kneeling Plank Tap Shoulder (Male)",
+  "descriptionPtBr": "Prancha ajoelhado é um exercício voltado principalmente para abdominais, realizado com peso corporal.",
+  "bodyPart": "abdômen",
+  "primaryMuscle": "Abdominais",
+  "secondaryMuscles": [
+    "Ombros",
+    "Tríceps braquial"
+  ],
+  "equipment": "Peso corporal",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Estabilização",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar prancha ajoelhado",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de estabilização sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/3239_kneeling-plank-tap-shoulder-male.gif",
+    "thumbnailUrl": "/media/thumbnails/3239_kneeling-plank-tap-shoulder-male.jpg",
+    "originalFilename": "3239_kneeling-plank-tap-shoulder-male.gif",
+    "relativePath": "waist/3239_kneeling-plank-tap-shoulder-male.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 18,
+    "fps": 4,
+    "durationMs": 4500,
+    "sizeBytes": 95127,
+    "sha256": "ed2ca1ed7dd11fc42ecc4493f2cdd2dd5e0595f1d63861bdd8befc7bbe587d6d"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

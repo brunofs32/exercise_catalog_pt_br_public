@@ -1,0 +1,65 @@
+{
+  "id": "0194",
+  "slug": "extensao-de-triceps-com-polia-acima-da-cabeca-0194",
+  "namePtBr": "Extensão de tríceps com polia acima da cabeça",
+  "alternateNamesPtBr": [],
+  "nameEn": "Cable Overhead Triceps Extension (Rope Attachment)",
+  "descriptionPtBr": "Extensão de tríceps com polia acima da cabeça é um exercício voltado principalmente para tríceps braquial, realizado com polia.",
+  "bodyPart": "braços",
+  "primaryMuscle": "Tríceps braquial",
+  "secondaryMuscles": [
+    "Ombros"
+  ],
+  "equipment": "Polia",
+  "difficulty": "iniciante",
+  "exerciseType": "isolado",
+  "movementPattern": "Extensão de cotovelo",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar extensão de tríceps com polia acima da cabeça",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de extensão de cotovelo sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0194_cable-overhead-triceps-extension-rope-attachment.gif",
+    "thumbnailUrl": "/media/thumbnails/0194_cable-overhead-triceps-extension-rope-attachment.jpg",
+    "originalFilename": "0194_cable-overhead-triceps-extension-rope-attachment.gif",
+    "relativePath": "upper-arms/0194_cable-overhead-triceps-extension-rope-attachment.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 61224,
+    "sha256": "1748e678127c693454649cd8daaebb31d38293200cc0e968e84577c1a0c31e97"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

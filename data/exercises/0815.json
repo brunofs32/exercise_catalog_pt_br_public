@@ -1,0 +1,66 @@
+{
+  "id": "0815",
+  "slug": "triceps-dips-floor-com-barras-paralelas-0815",
+  "namePtBr": "Triceps dips floor com barras paralelas",
+  "alternateNamesPtBr": [],
+  "nameEn": "Triceps Dips Floor",
+  "descriptionPtBr": "Triceps dips floor com barras paralelas é um exercício voltado principalmente para tríceps braquial, realizado com peso corporal.",
+  "bodyPart": "braços",
+  "primaryMuscle": "Tríceps braquial",
+  "secondaryMuscles": [
+    "Peitoral",
+    "Ombros"
+  ],
+  "equipment": "Peso corporal",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Extensão de cotovelo",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar triceps dips floor com barras paralelas",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de extensão de cotovelo sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0815_triceps-dips-floor.gif",
+    "thumbnailUrl": "/media/thumbnails/0815_triceps-dips-floor.jpg",
+    "originalFilename": "0815_triceps-dips-floor.gif",
+    "relativePath": "upper-arms/0815_triceps-dips-floor.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 115621,
+    "sha256": "7573b485187b559761a69dfe5cc1b7bc77a8e151831b3910a2b495bb639b0c48"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

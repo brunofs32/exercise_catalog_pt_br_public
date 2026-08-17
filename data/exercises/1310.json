@@ -1,0 +1,66 @@
+{
+  "id": "1310",
+  "slug": "flexao-de-bracos-com-carga-adicional-1310",
+  "namePtBr": "Flexão de braços com carga adicional",
+  "alternateNamesPtBr": [],
+  "nameEn": "Weighted Drop Push Up",
+  "descriptionPtBr": "Flexão de braços com carga adicional é um exercício voltado principalmente para peitoral maior, realizado com carga adicional.",
+  "bodyPart": "peito",
+  "primaryMuscle": "Peitoral maior",
+  "secondaryMuscles": [
+    "Tríceps braquial",
+    "Ombros"
+  ],
+  "equipment": "Carga adicional",
+  "difficulty": "intermediário",
+  "exerciseType": "composto",
+  "movementPattern": "Empurrar horizontal",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar flexão de braços com carga adicional",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de empurrar horizontal sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/1310_weighted-drop-push-up.gif",
+    "thumbnailUrl": "/media/thumbnails/1310_weighted-drop-push-up.jpg",
+    "originalFilename": "1310_weighted-drop-push-up.gif",
+    "relativePath": "chest/1310_weighted-drop-push-up.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 24,
+    "fps": 4.8,
+    "durationMs": 5000,
+    "sizeBytes": 164744,
+    "sha256": "30b3159e5ee36ebe3a07c47a08240069d6dcbe6ccee1b42d614b4c662dcd3c30"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

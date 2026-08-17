@@ -1,0 +1,66 @@
+{
+  "id": "1308",
+  "slug": "supino-com-maquina-smith-com-pegada-aberta-1308",
+  "namePtBr": "Supino com máquina Smith com pegada aberta",
+  "alternateNamesPtBr": [],
+  "nameEn": "Smith Wide Grip Bench Press",
+  "descriptionPtBr": "Supino com máquina Smith com pegada aberta é um exercício voltado principalmente para peitoral maior, realizado com máquina smith.",
+  "bodyPart": "peito",
+  "primaryMuscle": "Peitoral maior",
+  "secondaryMuscles": [
+    "Tríceps braquial",
+    "Ombros"
+  ],
+  "equipment": "Máquina Smith",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Empurrar horizontal",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar supino com máquina smith com pegada aberta",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de empurrar horizontal sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/1308_smith-wide-grip-bench-press.gif",
+    "thumbnailUrl": "/media/thumbnails/1308_smith-wide-grip-bench-press.jpg",
+    "originalFilename": "1308_smith-wide-grip-bench-press.gif",
+    "relativePath": "chest/1308_smith-wide-grip-bench-press.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 99548,
+    "sha256": "9565f05c902e51cb8e53db51f5b36792da3e3a2c91a2e20a43f2cabe7850ae1b"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "2136",
+  "slug": "dumbbell-cuban-press-com-halter-2136",
+  "namePtBr": "Dumbbell cuban press com halter",
+  "alternateNamesPtBr": [],
+  "nameEn": "Dumbbell Cuban Press V. 2",
+  "descriptionPtBr": "Dumbbell cuban press com halter é um exercício voltado principalmente para deltoides, realizado com halter.",
+  "bodyPart": "ombros",
+  "primaryMuscle": "Deltoides",
+  "secondaryMuscles": [
+    "Tríceps braquial",
+    "Parte superior das costas"
+  ],
+  "equipment": "Halter",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Empurrar vertical",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar dumbbell cuban press com halter",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de empurrar vertical sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/2136_dumbbell-cuban-press-v-2.gif",
+    "thumbnailUrl": "/media/thumbnails/2136_dumbbell-cuban-press-v-2.jpg",
+    "originalFilename": "2136_dumbbell-cuban-press-v-2.gif",
+    "relativePath": "shoulders/2136_dumbbell-cuban-press-v-2.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 36,
+    "fps": 4,
+    "durationMs": 9000,
+    "sizeBytes": 189470,
+    "sha256": "e84ff3eb220cb3d73237828838e6d38291313ff7a686a4006b84a7d8278c8a97"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "2207",
+  "slug": "roller-side-lat-stretch-com-rolo-lateral-2207",
+  "namePtBr": "Roller side lat stretch com rolo lateral",
+  "alternateNamesPtBr": [],
+  "nameEn": "Roller Side Lat Stretch",
+  "descriptionPtBr": "Roller side lat stretch com rolo lateral é um exercício voltado principalmente para latíssimo do dorso, realizado com rolo.",
+  "bodyPart": "costas",
+  "primaryMuscle": "Latíssimo do dorso",
+  "secondaryMuscles": [
+    "Ombros",
+    "Tríceps braquial"
+  ],
+  "equipment": "Rolo",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Puxar horizontal",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar roller side lat stretch com rolo lateral",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de puxar horizontal sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/2207_roller-side-lat-stretch.gif",
+    "thumbnailUrl": "/media/thumbnails/2207_roller-side-lat-stretch.jpg",
+    "originalFilename": "2207_roller-side-lat-stretch.gif",
+    "relativePath": "back/2207_roller-side-lat-stretch.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 77169,
+    "sha256": "ce5c1fc9edeff2797440b6eac36892cec4f5c41a724fbbcfa4c3e8de2d7cb056"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

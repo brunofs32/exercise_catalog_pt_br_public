@@ -1,0 +1,66 @@
+{
+  "id": "0115",
+  "slug": "barbell-stiff-leg-good-morning-com-barra-0115",
+  "namePtBr": "Barbell stiff leg good morning com barra",
+  "alternateNamesPtBr": [],
+  "nameEn": "Barbell Stiff Leg Good Morning",
+  "descriptionPtBr": "Barbell stiff leg good morning com barra é um exercício voltado principalmente para glúteos, realizado com barra.",
+  "bodyPart": "coxas",
+  "primaryMuscle": "Glúteos",
+  "secondaryMuscles": [
+    "Isquiotibiais",
+    "Região lombar"
+  ],
+  "equipment": "Barra",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Flexão de joelho",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar barbell stiff leg good morning com barra",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de flexão de joelho sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0115_barbell-stiff-leg-good-morning.gif",
+    "thumbnailUrl": "/media/thumbnails/0115_barbell-stiff-leg-good-morning.jpg",
+    "originalFilename": "0115_barbell-stiff-leg-good-morning.gif",
+    "relativePath": "upper-legs/0115_barbell-stiff-leg-good-morning.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 81243,
+    "sha256": "1c496db05ff7cf12a175de02358387076bf686cb0f7050358da287440a50a630"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

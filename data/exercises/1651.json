@@ -1,0 +1,66 @@
+{
+  "id": "1651",
+  "slug": "afundo-com-halter-1651",
+  "namePtBr": "Afundo com halter",
+  "alternateNamesPtBr": [],
+  "nameEn": "Dumbbell Bicep Curl Lunge With Bowling Motion",
+  "descriptionPtBr": "Afundo com halter é um exercício voltado principalmente para bíceps braquial, realizado com halter.",
+  "bodyPart": "braços",
+  "primaryMuscle": "Bíceps braquial",
+  "secondaryMuscles": [
+    "Antebraços",
+    "Ombros"
+  ],
+  "equipment": "Halter",
+  "difficulty": "iniciante",
+  "exerciseType": "isolado",
+  "movementPattern": "Flexão de cotovelo",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar afundo com halter",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de flexão de cotovelo sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/1651_dumbbell-bicep-curl-lunge-with-bowling-motion.gif",
+    "thumbnailUrl": "/media/thumbnails/1651_dumbbell-bicep-curl-lunge-with-bowling-motion.jpg",
+    "originalFilename": "1651_dumbbell-bicep-curl-lunge-with-bowling-motion.gif",
+    "relativePath": "upper-arms/1651_dumbbell-bicep-curl-lunge-with-bowling-motion.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 92788,
+    "sha256": "6da28498cc7cf0b4e34e9701fbd267bed097430c04cbded336d1049dd5497e14"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

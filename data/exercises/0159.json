@@ -1,0 +1,66 @@
+{
+  "id": "0159",
+  "slug": "remada-com-polia-com-pegada-aberta-declinado-sentado-0159",
+  "namePtBr": "Remada com polia com pegada aberta declinado sentado",
+  "alternateNamesPtBr": [],
+  "nameEn": "Cable Decline Seated Wide Grip Row",
+  "descriptionPtBr": "Remada com polia com pegada aberta declinado sentado é um exercício voltado principalmente para parte superior das costas, realizado com polia.",
+  "bodyPart": "costas",
+  "primaryMuscle": "Parte superior das costas",
+  "secondaryMuscles": [
+    "Bíceps braquial",
+    "Antebraços"
+  ],
+  "equipment": "Polia",
+  "difficulty": "intermediário",
+  "exerciseType": "composto",
+  "movementPattern": "Puxar horizontal",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar remada com polia com pegada aberta declinado sentado",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de puxar horizontal sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0159_cable-decline-seated-wide-grip-row.gif",
+    "thumbnailUrl": "/media/thumbnails/0159_cable-decline-seated-wide-grip-row.jpg",
+    "originalFilename": "0159_cable-decline-seated-wide-grip-row.gif",
+    "relativePath": "back/0159_cable-decline-seated-wide-grip-row.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 98612,
+    "sha256": "b6efef6ab5c1a1b1901af830d8aa3e03dd3749c4cb69f944962c13c37a15ff57"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

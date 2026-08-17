@@ -1,0 +1,65 @@
+{
+  "id": "0453",
+  "slug": "extensao-de-triceps-com-barra-sentado-0453",
+  "namePtBr": "Extensão de tríceps com barra sentado",
+  "alternateNamesPtBr": [],
+  "nameEn": "Ez Barbell Seated Triceps Extension",
+  "descriptionPtBr": "Extensão de tríceps com barra sentado é um exercício voltado principalmente para tríceps braquial, realizado com barra ez.",
+  "bodyPart": "braços",
+  "primaryMuscle": "Tríceps braquial",
+  "secondaryMuscles": [
+    "Ombros"
+  ],
+  "equipment": "Barra EZ",
+  "difficulty": "iniciante",
+  "exerciseType": "isolado",
+  "movementPattern": "Extensão de cotovelo",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar extensão de tríceps com barra sentado",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de extensão de cotovelo sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0453_ez-barbell-seated-triceps-extension.gif",
+    "thumbnailUrl": "/media/thumbnails/0453_ez-barbell-seated-triceps-extension.jpg",
+    "originalFilename": "0453_ez-barbell-seated-triceps-extension.gif",
+    "relativePath": "upper-arms/0453_ez-barbell-seated-triceps-extension.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 88057,
+    "sha256": "70a4e80538a0a5d2174756491573263a8e62e7df9c80c7d8c85a8083fa088c92"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

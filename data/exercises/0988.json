@@ -1,0 +1,66 @@
+{
+  "id": "0988",
+  "slug": "remada-baixa-com-faixa-elastica-em-pe-unilateral-0988",
+  "namePtBr": "Remada baixa com faixa elástica em pé unilateral",
+  "alternateNamesPtBr": [],
+  "nameEn": "Band One Arm Standing Low Row",
+  "descriptionPtBr": "Remada baixa com faixa elástica em pé unilateral é um exercício voltado principalmente para parte superior das costas, realizado com faixa elástica.",
+  "bodyPart": "costas",
+  "primaryMuscle": "Parte superior das costas",
+  "secondaryMuscles": [
+    "Bíceps braquial",
+    "Ombros"
+  ],
+  "equipment": "Faixa elástica",
+  "difficulty": "intermediário",
+  "exerciseType": "composto",
+  "movementPattern": "Puxar horizontal",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar remada baixa com faixa elástica em pé unilateral",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de puxar horizontal sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0988_band-one-arm-standing-low-row.gif",
+    "thumbnailUrl": "/media/thumbnails/0988_band-one-arm-standing-low-row.jpg",
+    "originalFilename": "0988_band-one-arm-standing-low-row.gif",
+    "relativePath": "back/0988_band-one-arm-standing-low-row.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 78645,
+    "sha256": "a7a39f7b5a1295714d6d9fd8fa2ea3601991e9ef7751db68ee1b12130110f459"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

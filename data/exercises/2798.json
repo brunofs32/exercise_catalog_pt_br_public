@@ -1,0 +1,67 @@
+{
+  "id": "2798",
+  "slug": "agachamento-com-barra-2798",
+  "namePtBr": "Agachamento com barra",
+  "alternateNamesPtBr": [],
+  "nameEn": "Barbell Squat Jump Step Rear Lunge",
+  "descriptionPtBr": "Agachamento com barra é um exercício voltado principalmente para quadríceps, realizado com barra.",
+  "bodyPart": "coxas",
+  "primaryMuscle": "Quadríceps",
+  "secondaryMuscles": [
+    "Glúteos",
+    "Isquiotibiais",
+    "Panturrilhas"
+  ],
+  "equipment": "Barra",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Agachamento",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar agachamento com barra",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de agachamento sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/2798_barbell-squat-jump-step-rear-lunge.gif",
+    "thumbnailUrl": "/media/thumbnails/2798_barbell-squat-jump-step-rear-lunge.jpg",
+    "originalFilename": "2798_barbell-squat-jump-step-rear-lunge.gif",
+    "relativePath": "upper-legs/2798_barbell-squat-jump-step-rear-lunge.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 30,
+    "fps": 5.455,
+    "durationMs": 5500,
+    "sizeBytes": 207082,
+    "sha256": "e4b8430936234c6a961f290bdc5e95037a1970e13da6feb42e9594f5d8a662e0"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

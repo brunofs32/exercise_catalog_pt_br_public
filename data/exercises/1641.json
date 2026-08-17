@@ -1,0 +1,65 @@
+{
+  "id": "1641",
+  "slug": "rosca-com-polia-sentado-1641",
+  "namePtBr": "Rosca com polia sentado",
+  "alternateNamesPtBr": [],
+  "nameEn": "Cable Seated Curl",
+  "descriptionPtBr": "Rosca com polia sentado é um exercício voltado principalmente para bíceps braquial, realizado com polia.",
+  "bodyPart": "braços",
+  "primaryMuscle": "Bíceps braquial",
+  "secondaryMuscles": [
+    "Antebraços"
+  ],
+  "equipment": "Polia",
+  "difficulty": "iniciante",
+  "exerciseType": "isolado",
+  "movementPattern": "Flexão de cotovelo",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar rosca com polia sentado",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de flexão de cotovelo sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/1641_cable-seated-curl.gif",
+    "thumbnailUrl": "/media/thumbnails/1641_cable-seated-curl.jpg",
+    "originalFilename": "1641_cable-seated-curl.gif",
+    "relativePath": "upper-arms/1641_cable-seated-curl.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 130449,
+    "sha256": "696d076f4ae30e7acbcd77685756b9f1d548099acc903c7c163baf3d64c15aa8"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "0849",
+  "slug": "weighted-seated-twist-on-stability-ball-com-bola-suica-na-bola-suica-sentado-com-carga-adicional-0849",
+  "namePtBr": "Weighted seated twist on stability ball com bola suíça na bola suíça sentado com carga adicional",
+  "alternateNamesPtBr": [],
+  "nameEn": "Weighted Seated Twist (On Stability Ball)",
+  "descriptionPtBr": "Weighted seated twist on stability ball com bola suíça na bola suíça sentado com carga adicional é um exercício voltado principalmente para abdominais, realizado com carga adicional.",
+  "bodyPart": "abdômen",
+  "primaryMuscle": "Abdominais",
+  "secondaryMuscles": [
+    "Oblíquos",
+    "Região lombar"
+  ],
+  "equipment": "Carga adicional",
+  "difficulty": "intermediário",
+  "exerciseType": "composto",
+  "movementPattern": "Rotação",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar weighted seated twist on stability ball com bola suíça na bola suíça sentado com carga adicional",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de rotação sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0849_weighted-seated-twist-on-stability-ball.gif",
+    "thumbnailUrl": "/media/thumbnails/0849_weighted-seated-twist-on-stability-ball.jpg",
+    "originalFilename": "0849_weighted-seated-twist-on-stability-ball.gif",
+    "relativePath": "waist/0849_weighted-seated-twist-on-stability-ball.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 110370,
+    "sha256": "878da66ed5ba0a7eb6b63c449ace9ab926927013ec8efb6fd4d3262c8a1af5be"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

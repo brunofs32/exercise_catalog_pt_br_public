@@ -1,0 +1,66 @@
+{
+  "id": "1707",
+  "slug": "prone-twist-on-stability-ball-com-bola-suica-na-bola-suica-1707",
+  "namePtBr": "Prone twist on stability ball com bola suíça na bola suíça",
+  "alternateNamesPtBr": [],
+  "nameEn": "Prone Twist On Stability Ball",
+  "descriptionPtBr": "Prone twist on stability ball com bola suíça na bola suíça é um exercício voltado principalmente para abdominais, realizado com bola suíça.",
+  "bodyPart": "abdômen",
+  "primaryMuscle": "Abdominais",
+  "secondaryMuscles": [
+    "Oblíquos",
+    "Região lombar"
+  ],
+  "equipment": "Bola suíça",
+  "difficulty": "intermediário",
+  "exerciseType": "composto",
+  "movementPattern": "Rotação",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar prone twist on stability ball com bola suíça na bola suíça",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de rotação sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/1707_prone-twist-on-stability-ball.gif",
+    "thumbnailUrl": "/media/thumbnails/1707_prone-twist-on-stability-ball.jpg",
+    "originalFilename": "1707_prone-twist-on-stability-ball.gif",
+    "relativePath": "waist/1707_prone-twist-on-stability-ball.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 88444,
+    "sha256": "7b2897f4e489f3dcacfa68f7fbfa190871f713f34b8a2c0a76b65da4c2779e59"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

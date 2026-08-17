@@ -1,0 +1,66 @@
+{
+  "id": "1384",
+  "slug": "elevacao-de-panturrilhas-1384",
+  "namePtBr": "Elevação de panturrilhas",
+  "alternateNamesPtBr": [],
+  "nameEn": "Hack One Leg Calf Raise",
+  "descriptionPtBr": "Elevação de panturrilhas é um exercício voltado principalmente para panturrilhas, realizado com trenó.",
+  "bodyPart": "panturrilhas",
+  "primaryMuscle": "Panturrilhas",
+  "secondaryMuscles": [
+    "Isquiotibiais",
+    "Glúteos"
+  ],
+  "equipment": "Trenó",
+  "difficulty": "iniciante",
+  "exerciseType": "isolado",
+  "movementPattern": "Flexão plantar",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar elevação de panturrilhas",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de flexão plantar sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/1384_hack-one-leg-calf-raise.gif",
+    "thumbnailUrl": "/media/thumbnails/1384_hack-one-leg-calf-raise.jpg",
+    "originalFilename": "1384_hack-one-leg-calf-raise.gif",
+    "relativePath": "lower-legs/1384_hack-one-leg-calf-raise.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 108648,
+    "sha256": "1717534160bcb6c777b5a00887aa7ec1118ece3951a26e15a85dd6d7ea7008fe"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "0192",
+  "slug": "elevacao-lateral-com-polia-unilateral-0192",
+  "namePtBr": "Elevação lateral com polia unilateral",
+  "alternateNamesPtBr": [],
+  "nameEn": "Cable One Arm Lateral Raise",
+  "descriptionPtBr": "Elevação lateral com polia unilateral é um exercício voltado principalmente para deltoides, realizado com polia.",
+  "bodyPart": "ombros",
+  "primaryMuscle": "Deltoides",
+  "secondaryMuscles": [
+    "Trapézio",
+    "Tríceps braquial"
+  ],
+  "equipment": "Polia",
+  "difficulty": "intermediário",
+  "exerciseType": "isolado",
+  "movementPattern": "Elevação de ombro",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar elevação lateral com polia unilateral",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de elevação de ombro sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0192_cable-one-arm-lateral-raise.gif",
+    "thumbnailUrl": "/media/thumbnails/0192_cable-one-arm-lateral-raise.jpg",
+    "originalFilename": "0192_cable-one-arm-lateral-raise.gif",
+    "relativePath": "shoulders/0192_cable-one-arm-lateral-raise.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 89843,
+    "sha256": "8e07af3034a1270c824585f6cc7360d8902e54655468014a357a075c4ad8da9f"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

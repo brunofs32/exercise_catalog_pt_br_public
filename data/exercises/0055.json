@@ -1,0 +1,66 @@
+{
+  "id": "0055",
+  "slug": "barbell-lying-close-grip-press-com-barra-com-pegada-fechada-deitado-0055",
+  "namePtBr": "Barbell lying close grip press com barra com pegada fechada deitado",
+  "alternateNamesPtBr": [],
+  "nameEn": "Barbell Lying Close Grip Press",
+  "descriptionPtBr": "Barbell lying close grip press com barra com pegada fechada deitado é um exercício voltado principalmente para tríceps braquial, realizado com barra.",
+  "bodyPart": "braços",
+  "primaryMuscle": "Tríceps braquial",
+  "secondaryMuscles": [
+    "Peitoral",
+    "Ombros"
+  ],
+  "equipment": "Barra",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Flexão de cotovelo",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar barbell lying close grip press com barra com pegada fechada deitado",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de flexão de cotovelo sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0055_barbell-lying-close-grip-press.gif",
+    "thumbnailUrl": "/media/thumbnails/0055_barbell-lying-close-grip-press.jpg",
+    "originalFilename": "0055_barbell-lying-close-grip-press.gif",
+    "relativePath": "upper-arms/0055_barbell-lying-close-grip-press.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 105034,
+    "sha256": "b9fe27a4781ac7c1c2cef9fd2591469d3b62d65e1fe3f6891629492e4b0ce801"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

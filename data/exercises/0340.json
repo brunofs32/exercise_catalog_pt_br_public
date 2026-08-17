@@ -1,0 +1,66 @@
+{
+  "id": "0340",
+  "slug": "dumbbell-lying-hammer-press-com-halter-deitado-0340",
+  "namePtBr": "Dumbbell lying hammer press com halter deitado",
+  "alternateNamesPtBr": [],
+  "nameEn": "Dumbbell Lying Hammer Press",
+  "descriptionPtBr": "Dumbbell lying hammer press com halter deitado é um exercício voltado principalmente para peitoral maior, realizado com halter.",
+  "bodyPart": "peito",
+  "primaryMuscle": "Peitoral maior",
+  "secondaryMuscles": [
+    "Tríceps braquial",
+    "Ombros"
+  ],
+  "equipment": "Halter",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Empurrar horizontal",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar dumbbell lying hammer press com halter deitado",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de empurrar horizontal sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0340_dumbbell-lying-hammer-press.gif",
+    "thumbnailUrl": "/media/thumbnails/0340_dumbbell-lying-hammer-press.jpg",
+    "originalFilename": "0340_dumbbell-lying-hammer-press.gif",
+    "relativePath": "chest/0340_dumbbell-lying-hammer-press.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 120186,
+    "sha256": "a8af70e728c377e4a75477fa751563c6d5195c65be046af1fead363b146047cf"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

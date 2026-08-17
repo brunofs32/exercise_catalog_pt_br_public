@@ -1,0 +1,66 @@
+{
+  "id": "0036",
+  "slug": "barbell-decline-wide-grip-press-com-barra-com-pegada-aberta-declinado-0036",
+  "namePtBr": "Barbell decline wide grip press com barra com pegada aberta declinado",
+  "alternateNamesPtBr": [],
+  "nameEn": "Barbell Decline Wide Grip Press",
+  "descriptionPtBr": "Barbell decline wide grip press com barra com pegada aberta declinado é um exercício voltado principalmente para peitoral maior, realizado com barra.",
+  "bodyPart": "peito",
+  "primaryMuscle": "Peitoral maior",
+  "secondaryMuscles": [
+    "Tríceps braquial",
+    "Ombros"
+  ],
+  "equipment": "Barra",
+  "difficulty": "intermediário",
+  "exerciseType": "composto",
+  "movementPattern": "Empurrar horizontal",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar barbell decline wide grip press com barra com pegada aberta declinado",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de empurrar horizontal sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0036_barbell-decline-wide-grip-press.gif",
+    "thumbnailUrl": "/media/thumbnails/0036_barbell-decline-wide-grip-press.jpg",
+    "originalFilename": "0036_barbell-decline-wide-grip-press.gif",
+    "relativePath": "chest/0036_barbell-decline-wide-grip-press.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 124576,
+    "sha256": "a3849a5be63837d222197bf90d5fbabf3964ba021a74351bd3e75b473ce0002c"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

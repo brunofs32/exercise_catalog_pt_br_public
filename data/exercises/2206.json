@@ -1,0 +1,65 @@
+{
+  "id": "2206",
+  "slug": "abdominal-curto-com-rolo-inverso-2206",
+  "namePtBr": "Abdominal curto com rolo inverso",
+  "alternateNamesPtBr": [],
+  "nameEn": "Roller Reverse Crunch",
+  "descriptionPtBr": "Abdominal curto com rolo inverso é um exercício voltado principalmente para abdominais, realizado com rolo.",
+  "bodyPart": "abdômen",
+  "primaryMuscle": "Abdominais",
+  "secondaryMuscles": [
+    "Flexores do quadril"
+  ],
+  "equipment": "Rolo",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Estabilização",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar abdominal curto com rolo inverso",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de estabilização sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/2206_roller-reverse-crunch.gif",
+    "thumbnailUrl": "/media/thumbnails/2206_roller-reverse-crunch.jpg",
+    "originalFilename": "2206_roller-reverse-crunch.gif",
+    "relativePath": "waist/2206_roller-reverse-crunch.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 69919,
+    "sha256": "c7424a9423dfed6e51600cd6ea02eb0af0bf427ba4fe64fcc2bacab817614ff9"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

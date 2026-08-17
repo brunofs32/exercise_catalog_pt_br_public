@@ -1,0 +1,67 @@
+{
+  "id": "1312",
+  "slug": "corrida-1312",
+  "namePtBr": "Corrida",
+  "alternateNamesPtBr": [],
+  "nameEn": "Medicine Ball Chest Push With Run Release",
+  "descriptionPtBr": "Corrida é um exercício voltado principalmente para peitoral maior, realizado com bola medicinal.",
+  "bodyPart": "peito",
+  "primaryMuscle": "Peitoral maior",
+  "secondaryMuscles": [
+    "Tríceps braquial",
+    "Ombros",
+    "Core"
+  ],
+  "equipment": "Bola medicinal",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Empurrar horizontal",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar corrida",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de empurrar horizontal sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/1312_medicine-ball-chest-push-with-run-release.gif",
+    "thumbnailUrl": "/media/thumbnails/1312_medicine-ball-chest-push-with-run-release.jpg",
+    "originalFilename": "1312_medicine-ball-chest-push-with-run-release.gif",
+    "relativePath": "chest/1312_medicine-ball-chest-push-with-run-release.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 18,
+    "fps": 4,
+    "durationMs": 4500,
+    "sizeBytes": 101285,
+    "sha256": "87ee0fc339787a866ab2f47767adc36e4089f671fc520c6d211a7b72b5adb231"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

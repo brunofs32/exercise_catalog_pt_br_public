@@ -1,0 +1,66 @@
+{
+  "id": "0844",
+  "slug": "weighted-round-arm-com-carga-adicional-0844",
+  "namePtBr": "Weighted round arm com carga adicional",
+  "alternateNamesPtBr": [],
+  "nameEn": "Weighted Round Arm",
+  "descriptionPtBr": "Weighted round arm com carga adicional é um exercício voltado principalmente para deltoides, realizado com carga adicional.",
+  "bodyPart": "ombros",
+  "primaryMuscle": "Deltoides",
+  "secondaryMuscles": [
+    "Tríceps braquial",
+    "Parte superior das costas"
+  ],
+  "equipment": "Carga adicional",
+  "difficulty": "intermediário",
+  "exerciseType": "composto",
+  "movementPattern": "Empurrar vertical",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar weighted round arm com carga adicional",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de empurrar vertical sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0844_weighted-round-arm.gif",
+    "thumbnailUrl": "/media/thumbnails/0844_weighted-round-arm.jpg",
+    "originalFilename": "0844_weighted-round-arm.gif",
+    "relativePath": "shoulders/0844_weighted-round-arm.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 82317,
+    "sha256": "14ff03a7f78295f510b0288e1337fb8eebf17930cdb0ff178e098ba604c1059c"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

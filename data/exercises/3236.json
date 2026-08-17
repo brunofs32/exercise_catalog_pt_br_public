@@ -1,0 +1,66 @@
+{
+  "id": "3236",
+  "slug": "elevacao-pelvica-com-faixa-elastica-3236",
+  "namePtBr": "Elevação pélvica com faixa elástica",
+  "alternateNamesPtBr": [],
+  "nameEn": "Resistance Band Hip Thrusts On Knees (Female)",
+  "descriptionPtBr": "Elevação pélvica com faixa elástica é um exercício voltado principalmente para glúteos, realizado com faixa de resistência.",
+  "bodyPart": "coxas",
+  "primaryMuscle": "Glúteos",
+  "secondaryMuscles": [
+    "Isquiotibiais",
+    "Quadríceps"
+  ],
+  "equipment": "Faixa de resistência",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Dobradiça de quadril",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar elevação pélvica com faixa elástica",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de dobradiça de quadril sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/3236_resistance-band-hip-thrusts-on-knees-female.gif",
+    "thumbnailUrl": "/media/thumbnails/3236_resistance-band-hip-thrusts-on-knees-female.jpg",
+    "originalFilename": "3236_resistance-band-hip-thrusts-on-knees-female.gif",
+    "relativePath": "upper-legs/3236_resistance-band-hip-thrusts-on-knees-female.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 59836,
+    "sha256": "3cedc567d3c31ede7dcc68102f12ab26eb9c4ed327c8455d79276bd2d34dea78"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

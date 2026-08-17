@@ -1,0 +1,67 @@
+{
+  "id": "0098",
+  "slug": "agachamento-com-barra-lateral-0098",
+  "namePtBr": "Agachamento com barra lateral",
+  "alternateNamesPtBr": [],
+  "nameEn": "Barbell Side Split Squat",
+  "descriptionPtBr": "Agachamento com barra lateral é um exercício voltado principalmente para quadríceps, realizado com barra.",
+  "bodyPart": "coxas",
+  "primaryMuscle": "Quadríceps",
+  "secondaryMuscles": [
+    "Glúteos",
+    "Isquiotibiais",
+    "Panturrilhas"
+  ],
+  "equipment": "Barra",
+  "difficulty": "iniciante",
+  "exerciseType": "composto",
+  "movementPattern": "Agachamento",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar agachamento com barra lateral",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de agachamento sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/0098_barbell-side-split-squat.gif",
+    "thumbnailUrl": "/media/thumbnails/0098_barbell-side-split-squat.jpg",
+    "originalFilename": "0098_barbell-side-split-squat.gif",
+    "relativePath": "upper-legs/0098_barbell-side-split-squat.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 94874,
+    "sha256": "14d9c7a2a06914655564203c0fb467036b3fbce44dea6427c64b54cfe5ac392a"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

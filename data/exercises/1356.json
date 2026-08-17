@@ -1,0 +1,66 @@
+{
+  "id": "1356",
+  "slug": "remada-alta-com-maquina-unilateral-1356",
+  "namePtBr": "Remada alta com máquina unilateral",
+  "alternateNamesPtBr": [],
+  "nameEn": "Lever One Arm Lateral High Row",
+  "descriptionPtBr": "Remada alta com máquina unilateral é um exercício voltado principalmente para parte superior das costas, realizado com máquina articulada.",
+  "bodyPart": "costas",
+  "primaryMuscle": "Parte superior das costas",
+  "secondaryMuscles": [
+    "Bíceps braquial",
+    "Ombros"
+  ],
+  "equipment": "Máquina articulada",
+  "difficulty": "intermediário",
+  "exerciseType": "composto",
+  "movementPattern": "Puxar horizontal",
+  "steps": [
+    "Ajuste o equipamento e adote a posição inicial estável para executar remada alta com máquina unilateral",
+    "Mantenha a coluna neutra, as articulações alinhadas e o abdome levemente contraído",
+    "Realize o movimento de puxar horizontal sem impulso, respeitando uma amplitude confortável",
+    "Retorne lentamente à posição inicial e repita com o mesmo controle"
+  ],
+  "formCues": [
+    "Use uma carga que permita controlar todo o movimento",
+    "Mantenha as articulações alinhadas e evite compensações",
+    "Execute a fase de retorno de forma lenta",
+    "Interrompa a série se perder a postura"
+  ],
+  "commonMistakes": [
+    "Utilizar impulso para mover a resistência",
+    "Exagerar na amplitude e perder o alinhamento",
+    "Prender a respiração durante toda a execução",
+    "Usar carga acima da capacidade de controle"
+  ],
+  "breathing": "Expire durante a fase de maior esforço e inspire durante o retorno controlado.",
+  "cautions": [
+    "Ajuste o equipamento antes de iniciar",
+    "Reduza a carga ou a amplitude se sentir desconforto articular",
+    "Não execute o movimento com dor",
+    "Procure orientação profissional em caso de lesão, limitação ou dúvida técnica"
+  ],
+  "media": {
+    "gifUrl": "/media/gifs/1356_lever-one-arm-lateral-high-row.gif",
+    "thumbnailUrl": "/media/thumbnails/1356_lever-one-arm-lateral-high-row.jpg",
+    "originalFilename": "1356_lever-one-arm-lateral-high-row.gif",
+    "relativePath": "back/1356_lever-one-arm-lateral-high-row.gif",
+    "mimeType": "image/gif",
+    "width": 180,
+    "height": 180,
+    "frameCount": 12,
+    "fps": 4,
+    "durationMs": 3000,
+    "sizeBytes": 134362,
+    "sha256": "61896e22a09302cdb69da352e7db7e71d16c761771c266df498d0d6b6f66073f"
+  },
+  "sources": [],
+  "researchDate": "2026-08-17",
+  "reviewStatus": "manual_review",
+  "reviewNotes": [
+    "Equipamento, região corporal e músculos cruzados por ID com catálogo factual externo em 2026-08-17.",
+    "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
+    "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
+  ],
+  "datasetVersion": "1.1.0"
+}

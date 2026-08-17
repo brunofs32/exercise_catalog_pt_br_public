@@ -66,5 +66,8 @@
     "Execução, dificuldade, tipo, padrão de movimento e tradução ainda exigem validação individual por profissional de Educação Física.",
     "Nenhum texto de instrução ou mídia de terceiros foi copiado nesta auditoria."
   ],
-  "datasetVersion": "1.1.0"
+  "datasetVersion": "1.2.0",
+  "tags": [
+    "casa"
+  ]
 }
